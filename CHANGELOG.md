@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 - Laravel 11 eruit
+
+- Ondersteuning voor Laravel 11 vervalt (`illuminate/contracts` ^12 || ^13, Testbench 10/11). Laravel 11 krijgt geen beveiligingsupdates meer en Composer weigert die versies in CI
+- CI-matrix draait PHP 8.3/8.4 tegen Laravel 12 en 13
+- Dependabot bundelt updates per ecosysteem in één PR
+
 ## 0.1.1 - 2026-10-28
 
 PHPStan: viewnaam geannoteerd als view-string, geen functionele wijziging.
