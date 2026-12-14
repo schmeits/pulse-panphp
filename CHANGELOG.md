@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 - 2026-12-14
+
+Laravel 11 wordt niet meer ondersteund: vereist nu Laravel 12 of 13 (illuminate/contracts ^12 || ^13). Laravel 11 krijgt geen beveiligingsupdates meer. CI draait PHP 8.3/8.4 tegen Laravel 12 en 13.
+
 ## 2026-12-14 - Laravel 11 eruit
 
 - Ondersteuning voor Laravel 11 vervalt (`illuminate/contracts` ^12 || ^13, Testbench 10/11). Laravel 11 krijgt geen beveiligingsupdates meer en Composer weigert die versies in CI
