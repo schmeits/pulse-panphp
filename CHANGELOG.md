@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 - Pest 5
+
+- Dev: Pest 5 (en de Arch- en Laravel-plugin) toegestaan naast 3 en 4. Op PHP 8.4 met Laravel 13 draait CI nu Pest 5 met PHPUnit 13
+
 ## 0.2.0 - 2026-12-14
 
 Laravel 11 wordt niet meer ondersteund: vereist nu Laravel 12 of 13 (illuminate/contracts ^12 || ^13). Laravel 11 krijgt geen beveiligingsupdates meer. CI draait PHP 8.3/8.4 tegen Laravel 12 en 13.
